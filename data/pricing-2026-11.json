@@ -1,0 +1,87 @@
+{
+  "checked_date": "2026-11-28",
+  "publisher": "FormBlends",
+  "source_index_url": "https://formblends.com/report/data/compounded-glp1-price-index",
+  "currency": "USD",
+  "disclaimer": "Compounded medications are not FDA-approved. Independent clinician review is required.",
+  "programs": [
+    {
+      "provider": "FormBlends",
+      "medication": "Compounded Semaglutide",
+      "first_month_usd": 99,
+      "monthly_usd": 190,
+      "subscribe_save_monthly_usd": 165,
+      "membership_fee_usd": 0,
+      "includes": [
+        "clinician_review",
+        "medication",
+        "supplies",
+        "shipping"
+      ],
+      "url": "https://formblends.com/glp1"
+    },
+    {
+      "provider": "FormBlends",
+      "medication": "Compounded Tirzepatide",
+      "first_month_usd": 149,
+      "monthly_usd": 239,
+      "subscribe_save_monthly_usd": 214,
+      "membership_fee_usd": 0,
+      "includes": [
+        "clinician_review",
+        "medication",
+        "supplies",
+        "shipping"
+      ],
+      "url": "https://formblends.com/glp1"
+    },
+    {
+      "provider": "FormBlends",
+      "medication": "BPC-157",
+      "one_time_usd": 169,
+      "membership_fee_usd": 0,
+      "includes": [
+        "clinician_review",
+        "medication",
+        "shipping"
+      ],
+      "url": "https://formblends.com/products/bpc-157"
+    },
+    {
+      "provider": "FormBlends",
+      "medication": "Sermorelin",
+      "one_time_usd": 175,
+      "membership_fee_usd": 0,
+      "includes": [
+        "clinician_review",
+        "medication",
+        "shipping"
+      ],
+      "url": "https://formblends.com/products/sermorelin"
+    },
+    {
+      "provider": "FormBlends",
+      "medication": "GHK-Cu",
+      "one_time_usd": 179,
+      "membership_fee_usd": 0,
+      "includes": [
+        "clinician_review",
+        "medication",
+        "shipping"
+      ],
+      "url": "https://formblends.com/products"
+    },
+    {
+      "provider": "FormBlends",
+      "medication": "Tesamorelin",
+      "one_time_usd": 249,
+      "membership_fee_usd": 0,
+      "includes": [
+        "clinician_review",
+        "medication",
+        "shipping"
+      ],
+      "url": "https://formblends.com/products/tesamorelin"
+    }
+  ]
+}
